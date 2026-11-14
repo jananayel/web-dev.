@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f2;
+  margin: 0;
+  padding: 30px 16px;
+}
+
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.app h1 {
+  text-align: center;
+  color: #222;
+}
+
+.movie-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.movie-form input,
+.movie-form select,
+.movie-form textarea {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.movie-form input {
+  flex: 1;
+}
+
+.movie-form textarea {
+  width: 100%;
+  resize: vertical;
+}
+
+.add-btn {
+  background: #2e7d5b;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #256649;
+}
+
+.movie-list {
+  list-style: none;
+  padding: 0;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.movie-title {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.stars {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.review {
+  color: #555;
+  margin: 0;
+  font-size: 14px;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #c0392b;
+  color: white;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: #a93226;
+}
