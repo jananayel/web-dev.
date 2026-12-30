@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; }
+main { max-width: 600px; margin: 40px auto; padding: 0 16px; }
+form { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+input, textarea { padding: 10px; font: inherit; border: 1px solid #ccc; border-radius: 4px; }
+button { padding: 8px 14px; border: 0; border-radius: 4px; background: #222; color: white; cursor: pointer; align-self: flex-start; }
+article { background: white; padding: 16px; margin-bottom: 12px; border-radius: 4px; }
+h2 { margin: 0 0 8px; font-size: 18px; }
+.error { color: #b00020; }
